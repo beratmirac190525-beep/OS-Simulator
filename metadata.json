@@ -1,0 +1,6 @@
+{
+  "name": "Mini Oyun",
+  "description": "4 eğlenceli mini oyun içeren Türkçe oyun merkezi: XOX, Hafıza, Refleks ve Yılan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
